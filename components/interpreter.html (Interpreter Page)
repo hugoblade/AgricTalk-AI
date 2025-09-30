@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriTalk - Interpreter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>AgriTalk AI</h1>
+    <p>Smart Language Interpreter</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="interpreter.html">Interpreter</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero hero-interpreter">
+      <article>
+        <h2>Smart Interpreter</h2>
+        <p>Type your message and translate between English and Local Languages.</p>
+
+        <form id="interpreter-box" onsubmit="event.preventDefault(); translateText();">
+          <textarea id="inputText" placeholder="Type your message here..."></textarea><br>
+          <label for="langSelect">Translate to:</label>
+          <select id="langSelect">
+            <option value="bemba">Bemba</option>
+            <option value="tonga">Tonga</option>
+            <option value="nyanja">Nyanja</option>
+            <option value="lozi">Lozi</option>
+            <option value="english">English</option>
+          </select><br>
+          <button class="btn" type="submit">Translate</button>
+        </form>
+        <section id="outputText"></section>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>2025 AgriTalk AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

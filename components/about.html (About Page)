@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriTalk AI - About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>AgriTalk AI</h1>
+    <p>About Our Project</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="interpreter.html">Interpreter</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="section">
+      <h2>About AgriTalk AI</h2>
+      <p>
+        AgriTalk AI is a smart language interpreter designed for the agriculture sector.<br>
+        It helps farmers communicate with extension officers and access critical information about crop diseases, planting seasons, and market prices in their own language.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>2025 AgriTalk AI</p>
+  </footer>
+</body>
+</html>
